@@ -10,16 +10,8 @@ int LED_BUILTIN = 2; // 내부 LED에 해당하는 핀 번호
 
 void setup() {
   // 디지털 핀 LED 초기화_출력으로 내장됨.
-  
-
-https://user-images.githubusercontent.com/100557041/224249648-ad3b4bfb-9a16-47c5-9ad4-7d2a85a960c5.mp4
-
-
   pinMode(LED_BUILTIN, OUTPUT);
 }
-
-https://user-images.githubusercontent.com/100557041/224249693-2793a470-fa48-4a38-a2ff-2fd410fc701f.mp4
-
 
 // 루프 기능은 영원히 반복된다
 void loop() {
